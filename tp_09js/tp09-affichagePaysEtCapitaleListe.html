@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Tableau des Pays</title>
+  <style>
+    th { cursor: pointer; }
+  </style>
+</head>
+<body onload="chargerTableau()">
+  <h2>Tableau des pays (triables par population)</h2>
+
+  <table border="1" style="border-collapse: collapse; width: 80%;">
+    <thead>
+      <tr>
+        <th>Drapeau</th>
+        <th>Pays</th>
+        <th>Capitale</th>
+        <th>Région</th>
+        <th id="colPop" onclick="trierPopulation()">Population</th>
+      </tr>
+    </thead>
+    <tbody id="corps"></tbody>
+  </table>
+  <script src="tp09-affichagePaysEtCapitaleListe.js"></script>
+</body>
+</html>

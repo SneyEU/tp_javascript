@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Gestion des utilisateurs</title>
+</head>
+
+<body>
+  <h1>Gestion des utilisateurs</h1>
+
+  <label>Identifiant créateur :
+    <input type="text" id="creatorId">
+  </label>
+  <button id="btnLoad">Charger</button>
+  <button id="btnAdd">+ Ajouter</button>
+
+  <p id="status"></p>
+
+  <table border="1">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nom</th>
+        <th>Prénom</th>
+        <th>Date naissance</th>
+        <th>Lieu naissance</th>
+        <th>Adresse</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="users"></tbody>
+  </table>
+
+  <div id="formulaire">
+    <h3 id="formTitre">Créer un utilisateur</h3>
+    <form id="userForm">
+      <input type="hidden" id="userId">
+      <label>Nom : <input id="nom"></label><br>
+      <label>Prénom : <input id="prenom"></label><br>
+      <label>Genre : <input id="genre"></label><br>
+      <label>Date naissance : <input type="date" id="dateNaissance"></label><br>
+      <label>Lieu naissance : <input id="lieuNaissance"></label><br>
+      <label>Adresse :
+          <input name="numeroRue" type="text" id="numeroRue">
+          <input name="libelleRue" type="text" id="libelleRue">
+          <input name="codePostal" type="text" id="codePostal">
+          <input name="ville" type="text" id="ville">
+        </label><br>
+        <button type="submit">Valider</button>
+        <button type="button" id="cancel">Annuler</button>
+    </form>
+    <p id="erreur"></p>
+  </div>
+
+  <script src="exo2-utilisateurs.js"></script>
+</body>
+
+</html>

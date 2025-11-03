@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Opérations</title>
+    <script src="tp08-operation.js" defer></script>
+</head>
+
+<body>
+    <h1>Opérations</h1>
+    <input name="nombre1" type="text" id="nombre1">
+    <input name="nombre2" type="text" id="nombre2">
+    <select id="operateur">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+    </select>
+    <button onclick="calculer()">Calculer</button>
+    <div id="error" style="background-color:red;"></div>
+    <p><span id="resultat"></span></p>
+</body>
+
+</html>
